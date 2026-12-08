@@ -230,21 +230,21 @@
       <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 3 · Frente Branca (Sem Círculo)</span>
 
       <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] print:w-[90mm] print:h-[50mm] print:shadow-none print:break-after-page">
-        <!-- Wallpaper de laços azuis com alta transparência -->
-        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.10] pointer-events-none"></div>
+        <!-- Wallpaper de laços azuis com menos transparência (mais visível) -->
+        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.28] pointer-events-none"></div>
 
-        <!-- Halo branco central para leitura limpa da logo sem recorte circular -->
-        <div class="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.97)_42%,rgba(255,255,255,0.65)_66%,rgba(255,255,255,0)_100%)] pointer-events-none"></div>
+        <!-- Halo branco suave no centro para destacar a logo sem esconder o fundo -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.72)_26%,rgba(255,255,255,0.28)_56%,rgba(255,255,255,0)_100%)] pointer-events-none"></div>
 
         <!-- Moldura fina interna -->
         <div class="absolute inset-3.5 border border-[#5DA8AB]/25 pointer-events-none"></div>
 
-        <!-- Logo solta diretamente sobre o branco com transparência real (mesma cor exata dos outros modelos) -->
+        <!-- Logo solta diretamente sobre o branco com transparência real (1.5x maior) -->
         <div class="relative z-10 w-full h-full flex items-center justify-center pb-2">
           <img
             src="./assets/logo-mimi-transparente.png"
             alt="Logo Tiaras da Mimi"
-            class="w-[260px] h-[260px] object-contain select-none"
+            class="w-[390px] h-[390px] object-contain select-none"
           />
         </div>
 
@@ -259,7 +259,7 @@
       <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 3 · Verso</span>
 
       <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] flex items-center px-8 pb-2 print:w-[90mm] print:h-[50mm] print:shadow-none">
-        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.04] pointer-events-none"></div>
+        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.12] pointer-events-none"></div>
 
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
@@ -281,7 +281,7 @@
             Tiaras da Mimi
           </h2>
           <p class="mt-1.5 text-[11.5px] leading-snug text-slate-500 font-normal">
-            Laços, tiaras e acessórios feitos com carinho
+            Acessórios feitos com carinho.
           </p>
 
           <div class="mt-4 space-y-2 text-[12px] text-slate-700 font-medium">
