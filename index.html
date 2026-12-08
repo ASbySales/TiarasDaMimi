@@ -34,38 +34,64 @@
   <!-- Barra de progresso sutil no topo controlada pelo scroll -->
   <div id="scroll-bar" class="fixed top-0 left-0 right-0 h-[3px] bg-[#357E82] origin-left scale-x-0 z-50"></div>
 
-  <!-- Fundo com estampa de laços em parallax no scroll -->
+  <!-- Fundo com estampa de laços em movimento contínuo e parallax -->
   <div id="bg-lacos" class="fixed inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.13] mix-blend-multiply pointer-events-none scale-110"></div>
 
-  <!-- Laços decorativos flutuantes que se movem com o scroll -->
-  <svg class="laco-float fixed top-20 -left-4 w-16 h-16 text-[#45979A]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Halo suave respirando atrás do topo -->
+  <div id="mimi-aura" class="fixed top-[-80px] left-1/2 -translate-x-1/2 w-[380px] h-[380px] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.85)_0%,rgba(224,240,240,0)_70%)] pointer-events-none"></div>
+
+  <!-- Laços decorativos flutuantes (animados continuamente mesmo parado) -->
+  <svg class="laco-idle fixed top-16 -left-3 w-16 h-16 text-[#45979A]/22 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
-    <path d="M30 33 L20 52" />
-    <path d="M34 33 L44 52" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
   </svg>
-  <svg class="laco-float fixed top-1/2 -right-4 w-20 h-20 text-[#357E82]/15 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg class="laco-idle fixed top-28 -right-4 w-14 h-14 text-[#357E82]/18 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
-    <path d="M30 33 L20 52" />
-    <path d="M34 33 L44 52" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
   </svg>
-  <svg class="laco-float fixed bottom-16 left-3 w-12 h-12 text-[#45979A]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg class="laco-idle fixed top-[48%] -right-4 w-20 h-20 text-[#357E82]/16 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
-    <path d="M30 33 L20 52" />
-    <path d="M34 33 L44 52" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
   </svg>
+  <svg class="laco-idle fixed top-[60%] -left-2 w-12 h-12 text-[#45979A]/22 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
+    <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
+    <circle cx="32" cy="30" r="3.5" fill="currentColor" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
+  </svg>
+  <svg class="laco-idle fixed bottom-16 left-4 w-12 h-12 text-[#45979A]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
+    <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
+    <circle cx="32" cy="30" r="3.5" fill="currentColor" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
+  </svg>
+  <svg class="laco-idle fixed bottom-24 right-5 w-11 h-11 text-[#357E82]/18 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
+    <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
+    <circle cx="32" cy="30" r="3.5" fill="currentColor" />
+    <path d="M30 33 L20 52" /><path d="M34 33 L44 52" />
+  </svg>
+
+  <!-- Pérolas / brilhos delicados flutuando continuamente -->
+  <span class="pearl-idle fixed bottom-10 left-[14%] w-2.5 h-2.5 rounded-full bg-white/80 shadow-sm pointer-events-none"></span>
+  <span class="pearl-idle fixed bottom-24 left-[82%] w-2 h-2 rounded-full bg-[#45979A]/35 pointer-events-none"></span>
+  <span class="pearl-idle fixed bottom-16 left-[28%] w-1.5 h-1.5 rounded-full bg-white/90 pointer-events-none"></span>
+  <span class="pearl-idle fixed bottom-32 left-[68%] w-2.5 h-2.5 rounded-full bg-white/75 pointer-events-none"></span>
+  <span class="pearl-idle fixed bottom-8 left-[50%] w-2 h-2 rounded-full bg-[#45979A]/30 pointer-events-none"></span>
+  <span class="pearl-idle fixed bottom-20 left-[90%] w-1.5 h-1.5 rounded-full bg-white/85 pointer-events-none"></span>
 
   <!-- Container Mobile-First -->
   <main class="relative z-10 max-w-[440px] mx-auto px-5 pt-10 pb-16">
 
-    <!-- Cabeçalho: logo perfeitamente circular com overflow-hidden (zero bug quadrado) -->
+    <!-- Cabeçalho -->
     <header class="text-center flex flex-col items-center">
-      <div id="logo-nuvem" class="relative w-36 h-36 rounded-full overflow-hidden bg-[#E0F0F0] shadow-[0_18px_40px_-14px_rgba(36,92,95,0.28)] ring-4 ring-white/80 flex items-center justify-center">
+      <div id="logo-nuvem" class="relative w-32 h-32 rounded-full overflow-hidden bg-[#E0F0F0] shadow-[0_18px_40px_-14px_rgba(36,92,95,0.28)] ring-4 ring-white/85 flex items-center justify-center">
         <img
           src="./assets/logo-mimi-claro.jpg"
           alt="Logo Tiaras da Mimi"
@@ -73,7 +99,7 @@
         />
       </div>
 
-      <p class="hero-item mt-5 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#357E82]">
+      <p class="hero-item mt-4 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#357E82]">
         Feito à mão com carinho
       </p>
 
@@ -81,22 +107,38 @@
         Tiaras da Mimi
       </h1>
 
-      <p class="hero-item mt-2 text-sm text-slate-600 max-w-[300px] leading-relaxed">
+      <p class="hero-item mt-1.5 text-sm text-slate-600 max-w-[300px] leading-relaxed">
         Laços, tiaras e acessórios artesanais para deixar cada momento ainda mais especial.
       </p>
     </header>
 
-    <!-- Lista de Links: elevação limpa por sombra suave (sem bordas azuis artificiais) -->
-    <section class="mt-9 space-y-3">
+    <!-- ============================================================ -->
+    <!-- ROLL HORIZONTAL 3D INFINITO (ACIMA DO BOTÃO WHATSAPP)        -->
+    <!-- ============================================================ -->
+    <section class="hero-item mt-7 mb-2 select-none">
+      <div
+        id="orbit-stage"
+        class="relative w-full h-[215px] flex items-center justify-center overflow-visible cursor-grab active:cursor-grabbing touch-pan-y"
+        aria-label="Vitrine em movimento Tiaras da Mimi"
+      ></div>
+      <div class="text-center mt-1">
+        <p id="orbit-tag" class="text-[10px] uppercase tracking-[0.22em] text-[#357E82]/85 font-semibold"></p>
+        <p id="orbit-title" class="font-display font-bold text-[15px] text-[#1F5356] leading-snug"></p>
+      </div>
+    </section>
 
-      <!-- Link Principal (Destaque sólido limpo) -->
+    <!-- Lista de Links -->
+    <section class="mt-6 space-y-3">
+
+      <!-- Link 1: WhatsApp (com brilho sutil contínuo passando) -->
       <a
         href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20Tiaras%20da%20Mimi%20e%20gostaria%20de%20fazer%20um%20pedido."
         target="_blank"
         rel="noopener"
-        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-[#2E7579] text-white shadow-[0_14px_28px_-10px_rgba(36,92,95,0.45)] hover:bg-[#266366] hover:-translate-y-0.5 active:scale-[0.99] transition"
+        class="link-card relative overflow-hidden group flex items-center justify-between px-4 py-4 rounded-2xl bg-[#2E7579] text-white shadow-[0_14px_28px_-10px_rgba(36,92,95,0.45)] hover:bg-[#266366] hover:-translate-y-0.5 active:scale-[0.99] transition"
       >
-        <div class="flex items-center gap-3.5">
+        <span class="cta-sheen absolute inset-y-0 -left-1/2 w-1/3 bg-gradient-to-r from-transparent via-white/25 to-transparent skew-x-[-20deg] pointer-events-none"></span>
+        <div class="relative z-10 flex items-center gap-3.5">
           <span class="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
@@ -107,31 +149,10 @@
             <p class="text-xs text-white/80 mt-0.5">Atendimento rápido · (83) 98668-0720</p>
           </div>
         </div>
-        <span class="text-white/80 group-hover:translate-x-1 transition">→</span>
+        <span class="relative z-10 text-white/80 group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 2 -->
-      <a
-        href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Quero%20encomendar%20uma%20tiara%20ou%20la%C3%A7o%20personalizado%20na%20Tiaras%20da%20Mimi."
-        target="_blank"
-        rel="noopener"
-        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-white shadow-[0_6px_20px_-6px_rgba(36,92,95,0.12)] hover:shadow-[0_12px_26px_-8px_rgba(36,92,95,0.2)] hover:-translate-y-0.5 active:scale-[0.99] transition"
-      >
-        <div class="flex items-center gap-3.5">
-          <span class="w-10 h-10 rounded-full bg-[#EAF5F5] text-[#2E7579] flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-4.9-3.6h6.1z"/>
-            </svg>
-          </span>
-          <div>
-            <p class="font-display font-bold text-[15px] text-slate-800 leading-tight">Encomendas Personalizadas</p>
-            <p class="text-xs text-slate-500 mt-0.5">Escolha cores, temas e detalhes sob medida</p>
-          </div>
-        </div>
-        <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
-      </a>
-
-      <!-- Link 3 -->
+      <!-- Link 2: Instagram -->
       <a
         href="https://www.instagram.com/tiaras_da_mimi/"
         target="_blank"
@@ -154,9 +175,9 @@
         <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 4 -->
+      <!-- Link 3: Endereço no Google Maps -->
       <a
-        href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Pode%20me%20enviar%20as%20op%C3%A7%C3%B5es%20e%20valores%20dos%20kits%20dispon%C3%ADveis?"
+        href="https://www.google.com/maps/search/?api=1&query=Rua+Vicente+Correia+144+Centenario+Campina+Grande+PB"
         target="_blank"
         rel="noopener"
         class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-white shadow-[0_6px_20px_-6px_rgba(36,92,95,0.12)] hover:shadow-[0_12px_26px_-8px_rgba(36,92,95,0.2)] hover:-translate-y-0.5 active:scale-[0.99] transition"
@@ -164,20 +185,19 @@
         <div class="flex items-center gap-3.5">
           <span class="w-10 h-10 rounded-full bg-[#EAF5F5] text-[#2E7579] flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
-              <path d="M3 6h18"/>
-              <path d="M16 10a4 4 0 0 1-8 0"/>
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
             </svg>
           </span>
           <div>
-            <p class="font-display font-bold text-[15px] text-slate-800 leading-tight">Kits &amp; Pronta Entrega</p>
-            <p class="text-xs text-slate-500 mt-0.5">Consulte peças disponíveis hoje</p>
+            <p class="font-display font-bold text-[15px] text-slate-800 leading-tight">Como Chegar · Google Maps</p>
+            <p class="text-xs text-slate-500 mt-0.5">Rua Vicente Correia, 144 — Centenário</p>
           </div>
         </div>
         <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Faixa limpa de etapas (sem bordas azuis nem caixas dentro de caixa) -->
+      <!-- Faixa limpa de etapas -->
       <div class="link-card mt-5 py-4 px-2 rounded-2xl bg-white/80 shadow-[0_6px_20px_-6px_rgba(36,92,95,0.1)] grid grid-cols-3 divide-x divide-slate-200/80 text-center">
         <div class="px-2">
           <p class="font-display font-bold text-sm text-[#1F5356]">1. Escolha</p>
@@ -224,6 +244,116 @@
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
+    // ============================================================
+    // DADOS DO ROLL 3D INFINITO (Pronto para trocar por fotos reais)
+    // Basta preencher `img: "./assets/foto-1.jpg"` em cada item
+    // ============================================================
+    const CAROUSEL_ITEMS = [
+      { tag: "COLEÇÃO · LAÇOS", title: "Laço Boutique", img: null, bg: "linear-gradient(155deg,#ffffff 0%,#D8ECEC 100%)", accent: "#2E7579" },
+      { tag: "FEITO À MÃO", title: "Tiara de Pérolas", img: null, bg: "linear-gradient(155deg,#F8FCFC 0%,#C8E4E5 100%)", accent: "#357E82" },
+      { tag: "DELICADEZA", title: "Parzinho Escolar", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#DCEFEF 100%)", accent: "#45979A" },
+      { tag: "SOB MEDIDA", title: "Kit Maternidade", img: null, bg: "linear-gradient(155deg,#F4FAFA 0%,#BFE0E1 100%)", accent: "#245C5F" },
+      { tag: "ACESSÓRIOS", title: "Tiara Bordada", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#D4EBEB 100%)", accent: "#2E7579" },
+      { tag: "DESTAQUE", title: "Laço de Organza", img: null, bg: "linear-gradient(155deg,#F6FBFB 0%,#C9E5E6 100%)", accent: "#357E82" },
+      { tag: "EXCLUSIVO", title: "Faixinha Baby", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#D8EDED 100%)", accent: "#45979A" },
+      { tag: "ENCOMENDA", title: "Kit Festa", img: null, bg: "linear-gradient(155deg,#F3FAFA 0%,#C2E2E3 100%)", accent: "#245C5F" }
+    ];
+
+    // Construção do Carrossel Orbital 3D Infinito
+    (function initOrbitCarousel() {
+      const stage = document.getElementById("orbit-stage");
+      const tagEl = document.getElementById("orbit-tag");
+      const titleEl = document.getElementById("orbit-title");
+      if (!stage) return;
+
+      const count = CAROUSEL_ITEMS.length;
+      const cards = CAROUSEL_ITEMS.map((item) => {
+        const el = document.createElement("div");
+        el.className = "absolute w-[114px] h-[152px] rounded-2xl overflow-hidden shadow-[0_18px_36px_-12px_rgba(31,83,86,0.32)] ring-2 ring-white/90 will-change-transform";
+        if (item.img) {
+          el.innerHTML = `<img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover pointer-events-none select-none" />`;
+        } else {
+          el.style.background = item.bg;
+          el.innerHTML = `
+            <div class="w-full h-full relative flex flex-col items-center justify-center p-3 text-center">
+              <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.14] mix-blend-multiply"></div>
+              <svg class="relative z-10 w-10 h-10 mb-2" style="color:${item.accent}" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M32 30 C21 16, 6 17, 9 30 C12 41, 24 38, 32 30 Z" fill="currentColor" fill-opacity="0.14" />
+                <path d="M32 30 C43 16, 58 17, 55 30 C52 41, 40 38, 32 30 Z" fill="currentColor" fill-opacity="0.14" />
+                <circle cx="32" cy="30" r="3.5" fill="currentColor" />
+                <path d="M30 34 L21 50" /><path d="M34 34 L43 50" />
+              </svg>
+              <span class="relative z-10 font-display font-bold text-[12px] leading-tight text-[#1F5356]">${item.title}</span>
+              <span class="relative z-10 mt-1 text-[9px] uppercase tracking-[0.14em] text-[#357E82]/80">Foto em breve</span>
+            </div>`;
+        }
+        stage.appendChild(el);
+        return el;
+      });
+
+      let angle = 0;
+      let velocity = 0.0052;
+      let dragging = false;
+      let lastX = 0;
+      let activeIdx = -1;
+
+      stage.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        lastX = e.clientX;
+        stage.setPointerCapture(e.pointerId);
+      });
+      stage.addEventListener("pointermove", (e) => {
+        if (!dragging) return;
+        const dx = e.clientX - lastX;
+        lastX = e.clientX;
+        angle += dx * 0.0085;
+      });
+      const endDrag = () => { dragging = false; };
+      stage.addEventListener("pointerup", endDrag);
+      stage.addEventListener("pointercancel", endDrag);
+
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function renderOrbit() {
+        if (!dragging && !prefersReduced) {
+          angle += velocity;
+        }
+        const rx = Math.min(stage.clientWidth * 0.42, 168);
+        let bestDepth = -1;
+        let bestIdx = 0;
+
+        for (let i = 0; i < count; i++) {
+          const theta = angle + (i / count) * Math.PI * 2;
+          const depth = (Math.cos(theta) + 1) / 2; // 1 = centro frontal, 0 = fundo
+          const x = Math.sin(theta) * rx;
+          const y = (1 - depth) * -32 + 12;
+          const scale = 0.56 + depth * 0.46;
+          const blur = Math.max(0, (1 - depth) * 3.6);
+          const opacity = 0.28 + depth * 0.72;
+          const z = Math.round(depth * 100);
+
+          const card = cards[i];
+          card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(3)})`;
+          card.style.filter = blur < 0.15 ? "none" : `blur(${blur.toFixed(2)}px)`;
+          card.style.opacity = opacity.toFixed(3);
+          card.style.zIndex = z;
+
+          if (depth > bestDepth) {
+            bestDepth = depth;
+            bestIdx = i;
+          }
+        }
+
+        if (bestIdx !== activeIdx) {
+          activeIdx = bestIdx;
+          tagEl.textContent = CAROUSEL_ITEMS[bestIdx].tag;
+          titleEl.textContent = CAROUSEL_ITEMS[bestIdx].title;
+        }
+      }
+
+      gsap.ticker.add(renderOrbit);
+    })();
+
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (!prefersReduced) {
@@ -231,13 +361,66 @@
       gsap.from("#logo-nuvem", { scale: 0.88, opacity: 0, duration: 0.75, ease: "back.out(1.4)" });
       gsap.from(".hero-item", { y: 18, opacity: 0, duration: 0.65, stagger: 0.1, delay: 0.12, ease: "power2.out" });
 
-      // 2. Flutuação contínua da logo
+      // 2. Animações contínuas (parado, sem o usuário mexer)
       gsap.to("#logo-nuvem", {
-        y: -6,
-        duration: 2.6,
+        y: -7,
+        duration: 2.4,
         repeat: -1,
         yoyo: true,
         ease: "sine.inOut"
+      });
+
+      gsap.to("#mimi-aura", {
+        scale: 1.12,
+        opacity: 0.65,
+        duration: 3.4,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut"
+      });
+
+      // Laços decorativos balançando e flutuando continuamente
+      gsap.utils.toArray(".laco-idle").forEach((laco, i) => {
+        gsap.to(laco, {
+          y: i % 2 === 0 ? -18 : 18,
+          x: i % 3 === 0 ? 10 : -10,
+          rotation: i % 2 === 0 ? 12 : -12,
+          duration: 3.2 + i * 0.55,
+          repeat: -1,
+          yoyo: true,
+          ease: "sine.inOut"
+        });
+      });
+
+      // Pérolas subindo continuamente em loop infinito
+      gsap.utils.toArray(".pearl-idle").forEach((pearl, i) => {
+        gsap.fromTo(pearl,
+          { y: 40, opacity: 0 },
+          {
+            y: -window.innerHeight * 0.85,
+            x: i % 2 === 0 ? 18 : -18,
+            opacity: 0.85,
+            duration: 7 + i * 1.3,
+            delay: i * 1.1,
+            repeat: -1,
+            ease: "none",
+            keyframes: {
+              "0%": { opacity: 0 },
+              "20%": { opacity: 0.85 },
+              "80%": { opacity: 0.75 },
+              "100%": { opacity: 0 }
+            }
+          }
+        );
+      });
+
+      // Brilho sutil passando periodicamente no botão principal do WhatsApp
+      gsap.to(".cta-sheen", {
+        x: "420%",
+        duration: 1.5,
+        repeat: -1,
+        repeatDelay: 3.4,
+        ease: "power2.inOut"
       });
 
       // 3. Barra de progresso no topo acompanhando o scroll
@@ -264,25 +447,10 @@
         }
       });
 
-      // 5. Laços decorativos giram e flutuam conforme o usuário rola a página
-      gsap.utils.toArray(".laco-float").forEach((laco, i) => {
-        gsap.to(laco, {
-          y: i % 2 === 0 ? -90 : 80,
-          rotation: i % 2 === 0 ? 18 : -18,
-          ease: "none",
-          scrollTrigger: {
-            trigger: document.body,
-            start: "top top",
-            end: "bottom bottom",
-            scrub: 0.8
-          }
-        });
-      });
-
-      // 6. Cada card de link aparece suavemente ao entrar na tela no scroll
+      // 5. Cada card de link aparece suavemente ao entrar na tela
       gsap.utils.toArray(".link-card").forEach((card, idx) => {
         gsap.from(card, {
-          y: 26,
+          y: 24,
           opacity: 0,
           duration: 0.55,
           delay: idx < 2 ? 0.22 + idx * 0.08 : 0,
