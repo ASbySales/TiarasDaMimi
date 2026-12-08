@@ -37,72 +37,61 @@
 </head>
 <body class="min-h-screen bg-[#ECEFEF] text-slate-800 font-body flex flex-col items-center justify-center py-10 px-6 print:bg-white print:p-0 print:m-0 print:block">
 
-  <!-- Container dos dois lados -->
-<div class="grid grid-cols-2 w-fit mx-auto gap-10 print:block print:gap-0">
+  <!-- Container dos dois modelos (2 fileiras x 2 colunas) -->
+  <div class="grid grid-cols-2 w-fit mx-auto gap-10 print:block print:gap-0">
+
     <!-- ============================================================ -->
-    <!-- FRENTE DO CARTÃO — TIARAS DA MIMI                            -->
+    <!-- MODELO 1 (MINT CLARO) — FRENTE                               -->
     <!-- ============================================================ -->
     <div class="flex flex-col items-center gap-2.5 print:block">
-      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Frente</span>
+      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 1 · Frente</span>
 
       <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-[#E0F0F0] shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] print:w-[90mm] print:h-[50mm] print:shadow-none print:break-after-page">
-        <!-- Estampa sutil dos laços em aquarela -->
         <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.16] mix-blend-multiply pointer-events-none"></div>
-
-        <!-- Halo central suave para a logo fundir com a estampa -->
         <div class="absolute inset-0 bg-[radial-gradient(circle,#E0F0F0_48%,rgba(224,240,240,0.85)_68%,rgba(224,240,240,0)_100%)] pointer-events-none"></div>
-
-        <!-- Moldura fina interna delicada -->
         <div class="absolute inset-3.5 border border-[#5DA8AB]/30 pointer-events-none"></div>
 
-        <!-- Logo centralizada -->
         <div class="relative z-10 w-full h-full flex flex-col items-center justify-center pb-2">
           <img
             src="./assets/logo-mimi-claro.jpg"
             alt="Logo Tiaras da Mimi"
-            class="w-[270px] h-[270px] object-contain select-none"
+            class="w-[260px] h-[260px] object-contain select-none"
           />
         </div>
 
-        <!-- Faixa elegante na base -->
         <div class="absolute bottom-0 inset-x-0 h-[10px] bg-gradient-to-r from-[#45979A] via-[#7BC0C2] to-[#45979A]"></div>
       </section>
     </div>
 
     <!-- ============================================================ -->
-    <!-- VERSO DO CARTÃO — TIARAS DA MIMI                             -->
+    <!-- MODELO 1 (MINT CLARO) — VERSO                                -->
     <!-- ============================================================ -->
     <div class="flex flex-col items-center gap-2.5 print:block">
-      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Verso</span>
+      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 1 · Verso</span>
 
-      <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] flex items-center px-9 pb-2 print:w-[90mm] print:h-[50mm] print:shadow-none">
-        <!-- Textura levíssima no canto superior direito -->
+      <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] flex items-center px-8 pb-2 print:w-[90mm] print:h-[50mm] print:shadow-none print:break-after-page">
         <div class="absolute -right-10 -top-10 w-44 h-44 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.07] mix-blend-multiply pointer-events-none"></div>
 
-        <!-- Coluna Esquerda: QR Code -->
-        <div class="relative z-10 flex flex-col items-center justify-center pr-8">
+        <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
-            <div id="qrcode-mimi" class="w-[116px] h-[116px] flex items-center justify-center"></div>
+            <div id="qrcode-mimi-1" class="w-[112px] h-[112px] flex items-center justify-center"></div>
           </div>
-          <p class="mt-2.5 text-[10.5px] leading-tight text-center text-slate-500 font-medium tracking-wide">
+          <p class="mt-2 text-[10px] leading-tight text-center text-slate-500 font-medium tracking-wide">
             Acesse nosso<br />Instagram
           </p>
         </div>
 
-        <!-- Divisória vertical fina -->
-        <div class="relative z-10 w-[1px] h-[168px] bg-gradient-to-b from-transparent via-[#66B2B5]/70 to-transparent"></div>
+        <div class="relative z-10 w-[1px] h-[174px] bg-gradient-to-b from-transparent via-[#66B2B5]/70 to-transparent"></div>
 
-        <!-- Coluna Direita: Marca, descrição e contatos -->
-        <div class="relative z-10 flex-1 pl-8 flex flex-col justify-center">
-          <h2 class="font-display font-bold text-[24px] tracking-[0.06em] text-[#357E82] uppercase leading-none">
+        <div class="relative z-10 flex-1 pl-7 flex flex-col justify-center">
+          <h2 class="font-display font-bold text-[22px] tracking-[0.05em] text-[#357E82] uppercase leading-none">
             Tiaras da Mimi
           </h2>
-          <p class="mt-2 text-[12px] leading-relaxed text-slate-500 font-normal">
-            Laços, tiaras e acessórios<br />feitos com carinho
+          <p class="mt-1.5 text-[11.5px] leading-snug text-slate-500 font-normal">
+            Laços, tiaras e acessórios feitos com carinho
           </p>
 
-          <!-- Contatos -->
-          <div class="mt-6 space-y-2.5 text-[12.5px] text-slate-700 font-medium">
+          <div class="mt-4 space-y-2 text-[12px] text-slate-700 font-medium">
             <div class="flex items-center gap-2.5">
               <span class="w-6 h-6 rounded-full bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -122,10 +111,115 @@
               </span>
               <span>@tiaras_da_mimi</span>
             </div>
+
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <span class="leading-tight">Rua Vicente Correia, 144 — Centenário</span>
+            </div>
           </div>
         </div>
 
-        <!-- Faixa elegante na base -->
+        <div class="absolute bottom-0 inset-x-0 h-[10px] bg-gradient-to-r from-[#45979A] via-[#7BC0C2] to-[#45979A]"></div>
+      </section>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MODELO 2 (FRENTE BRANCA + LAÇOS COM ALTA TRANSPARÊNCIA)      -->
+    <!-- ============================================================ -->
+    <div class="flex flex-col items-center gap-2.5 print:block">
+      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 2 · Frente Branca</span>
+
+      <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] print:w-[90mm] print:h-[50mm] print:shadow-none print:break-after-page">
+        <!-- Wallpaper de laços azuis com alta transparência (delicado sobre fundo branco) -->
+        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.11] pointer-events-none"></div>
+
+        <!-- Halo branco suave no centro para destacar a logo -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.94)_38%,rgba(255,255,255,0.55)_64%,rgba(255,255,255,0)_100%)] pointer-events-none"></div>
+
+        <!-- Moldura fina interna -->
+        <div class="absolute inset-3.5 border border-[#5DA8AB]/25 pointer-events-none"></div>
+
+        <!-- Logo centralizada dentro de medalhão circular limpo -->
+        <div class="relative z-10 w-full h-full flex items-center justify-center pb-2">
+          <div class="w-[188px] h-[188px] rounded-full overflow-hidden bg-[#E0F0F0] ring-4 ring-white shadow-[0_12px_28px_-10px_rgba(36,92,95,0.28)] flex items-center justify-center">
+            <img
+              src="./assets/logo-mimi-claro.jpg"
+              alt="Logo Tiaras da Mimi"
+              class="w-full h-full object-cover scale-110 rounded-full select-none"
+            />
+          </div>
+        </div>
+
+        <div class="absolute bottom-0 inset-x-0 h-[10px] bg-gradient-to-r from-[#45979A] via-[#7BC0C2] to-[#45979A]"></div>
+      </section>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MODELO 2 (FRENTE BRANCA) — VERSO                             -->
+    <!-- ============================================================ -->
+    <div class="flex flex-col items-center gap-2.5 print:block">
+      <span class="print:hidden text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Modelo 2 · Verso</span>
+
+      <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(32,78,80,0.28)] flex items-center px-8 pb-2 print:w-[90mm] print:h-[50mm] print:shadow-none">
+        <div class="absolute inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.05] pointer-events-none"></div>
+
+        <div class="relative z-10 flex flex-col items-center justify-center pr-7">
+          <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
+            <div id="qrcode-mimi-2" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+          </div>
+          <p class="mt-2 text-[10px] leading-tight text-center text-slate-500 font-medium tracking-wide">
+            Acesse nosso<br />Instagram
+          </p>
+        </div>
+
+        <div class="relative z-10 w-[1px] h-[174px] bg-gradient-to-b from-transparent via-[#66B2B5]/70 to-transparent"></div>
+
+        <div class="relative z-10 flex-1 pl-7 flex flex-col justify-center">
+          <h2 class="font-display font-bold text-[22px] tracking-[0.05em] text-[#357E82] uppercase leading-none">
+            Tiaras da Mimi
+          </h2>
+          <p class="mt-1.5 text-[11.5px] leading-snug text-slate-500 font-normal">
+            Laços, tiaras e acessórios feitos com carinho
+          </p>
+
+          <div class="mt-4 space-y-2 text-[12px] text-slate-700 font-medium">
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </span>
+              <span>(83) 98668-0720</span>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                </svg>
+              </span>
+              <span>@tiaras_da_mimi</span>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <span class="leading-tight">Rua Vicente Correia, 144 — Centenário</span>
+            </div>
+          </div>
+        </div>
+
         <div class="absolute bottom-0 inset-x-0 h-[10px] bg-gradient-to-r from-[#45979A] via-[#7BC0C2] to-[#45979A]"></div>
       </section>
     </div>
@@ -135,13 +229,15 @@
   <script>
     const QR_URL = "https://www.instagram.com/tiaras_da_mimi/";
 
-    new QRCode(document.getElementById("qrcode-mimi"), {
-      text: QR_URL,
-      width: 116,
-      height: 116,
-      colorDark: "#245C5F",
-      colorLight: "#FFFFFF",
-      correctLevel: QRCode.CorrectLevel.H
+    ["qrcode-mimi-1", "qrcode-mimi-2"].forEach((id) => {
+      new QRCode(document.getElementById(id), {
+        text: QR_URL,
+        width: 112,
+        height: 112,
+        colorDark: "#245C5F",
+        colorLight: "#FFFFFF",
+        correctLevel: QRCode.CorrectLevel.H
+      });
     });
   </script>
 </body>
