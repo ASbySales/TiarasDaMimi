@@ -25,9 +25,6 @@
     }
   </script>
 
-  <!-- Gerador de QR Code real -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
   <style>
     @media print {
       @page { size: 90mm 50mm; margin: 0; }
@@ -74,18 +71,11 @@
 
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
-            <div class="relative w-[112px] h-[112px] flex items-center justify-center">
-              <div id="qrcode-mimi-1" class="w-[112px] h-[112px] flex items-center justify-center"></div>
-              <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
-                <svg class="w-5 h-5 text-[#245C5F]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M32 30 C21 16, 6 17, 9 30 C12 41, 24 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <path d="M32 30 C43 16, 58 17, 55 30 C52 41, 40 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <circle cx="32" cy="30" r="4" fill="currentColor" />
-                  <path d="M30 34 L21 50" />
-                  <path d="M34 34 L43 50" />
-                </svg>
-              </span>
-            </div>
+            <img
+              src="./assets/qrcode-mimi.jpg"
+              alt="QR Code Tiaras da Mimi"
+              class="w-[112px] h-[112px] object-contain block select-none"
+            />
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-slate-500 font-medium tracking-wide">
             Acesse nosso<br />Instagram
@@ -175,18 +165,11 @@
 
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
-            <div class="relative w-[112px] h-[112px] flex items-center justify-center">
-              <div id="qrcode-mimi-2" class="w-[112px] h-[112px] flex items-center justify-center"></div>
-              <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
-                <svg class="w-5 h-5 text-[#245C5F]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M32 30 C21 16, 6 17, 9 30 C12 41, 24 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <path d="M32 30 C43 16, 58 17, 55 30 C52 41, 40 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <circle cx="32" cy="30" r="4" fill="currentColor" />
-                  <path d="M30 34 L21 50" />
-                  <path d="M34 34 L43 50" />
-                </svg>
-              </span>
-            </div>
+            <img
+              src="./assets/qrcode-mimi.jpg"
+              alt="QR Code Tiaras da Mimi"
+              class="w-[112px] h-[112px] object-contain block select-none"
+            />
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-slate-500 font-medium tracking-wide">
             Acesse nosso<br />Instagram
@@ -280,18 +263,11 @@
 
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#66B2B5]/60 bg-white">
-            <div class="relative w-[112px] h-[112px] flex items-center justify-center">
-              <div id="qrcode-mimi-3" class="w-[112px] h-[112px] flex items-center justify-center"></div>
-              <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
-                <svg class="w-5 h-5 text-[#245C5F]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M32 30 C21 16, 6 17, 9 30 C12 41, 24 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <path d="M32 30 C43 16, 58 17, 55 30 C52 41, 40 38, 32 30 Z" fill="currentColor" fill-opacity="0.16" />
-                  <circle cx="32" cy="30" r="4" fill="currentColor" />
-                  <path d="M30 34 L21 50" />
-                  <path d="M34 34 L43 50" />
-                </svg>
-              </span>
-            </div>
+            <img
+              src="./assets/qrcode-mimi.jpg"
+              alt="QR Code Tiaras da Mimi"
+              class="w-[112px] h-[112px] object-contain block select-none"
+            />
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-slate-500 font-medium tracking-wide">
             Acesse nosso<br />Instagram
@@ -347,19 +323,5 @@
 
   </div>
 
-  <script>
-    const QR_URL = "https://www.instagram.com/tiaras_da_mimi/";
-
-    ["qrcode-mimi-1", "qrcode-mimi-2", "qrcode-mimi-3"].forEach((id) => {
-      new QRCode(document.getElementById(id), {
-        text: QR_URL,
-        width: 112,
-        height: 112,
-        colorDark: "#245C5F",
-        colorLight: "#FFFFFF",
-        correctLevel: QRCode.CorrectLevel.H
-      });
-    });
-  </script>
 </body>
 </html>
