@@ -29,30 +29,30 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
-<body class="min-h-screen bg-[#E0F0F0] text-slate-800 font-body overflow-x-hidden selection:bg-[#45979A] selection:text-white">
+<body class="min-h-screen bg-[#E0F0F0] text-slate-800 font-body overflow-x-hidden selection:bg-[#357E82] selection:text-white">
 
-  <!-- Barra de progresso verde-água no topo controlada pelo scroll -->
-  <div id="scroll-bar" class="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#45979A] via-[#7BC0C2] to-[#357E82] origin-left scale-x-0 z-50"></div>
+  <!-- Barra de progresso sutil no topo controlada pelo scroll -->
+  <div id="scroll-bar" class="fixed top-0 left-0 right-0 h-[3px] bg-[#357E82] origin-left scale-x-0 z-50"></div>
 
   <!-- Fundo com estampa de laços em parallax no scroll -->
-  <div id="bg-lacos" class="fixed inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.14] mix-blend-multiply pointer-events-none scale-110"></div>
+  <div id="bg-lacos" class="fixed inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.13] mix-blend-multiply pointer-events-none scale-110"></div>
 
   <!-- Laços decorativos flutuantes que se movem com o scroll -->
-  <svg class="laco-float fixed top-20 -left-4 w-16 h-16 text-[#45979A]/25 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg class="laco-float fixed top-20 -left-4 w-16 h-16 text-[#45979A]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
     <path d="M30 33 L20 52" />
     <path d="M34 33 L44 52" />
   </svg>
-  <svg class="laco-float fixed top-1/2 -right-4 w-20 h-20 text-[#357E82]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg class="laco-float fixed top-1/2 -right-4 w-20 h-20 text-[#357E82]/15 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
     <path d="M30 33 L20 52" />
     <path d="M34 33 L44 52" />
   </svg>
-  <svg class="laco-float fixed bottom-16 left-3 w-12 h-12 text-[#45979A]/25 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <svg class="laco-float fixed bottom-16 left-3 w-12 h-12 text-[#45979A]/20 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 30 C22 18, 8 18, 10 30 C12 40, 24 38, 32 30 Z" />
     <path d="M32 30 C42 18, 56 18, 54 30 C52 40, 40 38, 32 30 Z" />
     <circle cx="32" cy="30" r="3.5" fill="currentColor" />
@@ -61,66 +61,65 @@
   </svg>
 
   <!-- Container Mobile-First -->
-  <main class="relative z-10 max-w-[440px] mx-auto px-5 pt-10 pb-14">
+  <main class="relative z-10 max-w-[440px] mx-auto px-5 pt-10 pb-16">
 
-    <!-- Cabeçalho com a mesma identidade da frente do cartão -->
+    <!-- Cabeçalho: logo perfeitamente circular com overflow-hidden (zero bug quadrado) -->
     <header class="text-center flex flex-col items-center">
-      <div id="logo-nuvem" class="relative w-44 h-44 flex items-center justify-center rounded-full bg-[radial-gradient(circle,#E0F0F0_55%,rgba(224,240,240,0)_100%)]">
+      <div id="logo-nuvem" class="relative w-36 h-36 rounded-full overflow-hidden bg-[#E0F0F0] shadow-[0_18px_40px_-14px_rgba(36,92,95,0.28)] ring-4 ring-white/80 flex items-center justify-center">
         <img
           src="./assets/logo-mimi-claro.jpg"
           alt="Logo Tiaras da Mimi"
-          class="w-40 h-40 object-contain select-none"
+          class="w-full h-full object-cover rounded-full scale-110 select-none"
         />
       </div>
 
-      <span class="hero-item inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/80 border border-[#66B2B5]/40 text-[11px] font-semibold tracking-[0.14em] uppercase text-[#357E82] shadow-xs">
-        <span class="w-1.5 h-1.5 rounded-full bg-[#45979A]"></span>
+      <p class="hero-item mt-5 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#357E82]">
         Feito à mão com carinho
-      </span>
+      </p>
 
-      <h1 class="hero-item mt-3 font-display font-bold text-3xl text-[#245C5F] tracking-wide">
+      <h1 class="hero-item mt-1 font-display font-bold text-3xl text-[#1F5356] tracking-wide">
         Tiaras da Mimi
       </h1>
 
-      <p class="hero-item mt-1.5 text-sm text-slate-600 max-w-[300px] leading-relaxed">
+      <p class="hero-item mt-2 text-sm text-slate-600 max-w-[300px] leading-relaxed">
         Laços, tiaras e acessórios artesanais para deixar cada momento ainda mais especial.
       </p>
     </header>
 
-    <!-- Lista de Links (cada card anima ao aparecer no scroll) -->
-    <section class="mt-8 space-y-3.5">
+    <!-- Lista de Links: elevação limpa por sombra suave (sem bordas azuis artificiais) -->
+    <section class="mt-9 space-y-3">
 
-      <!-- Link Principal (Destaque WhatsApp) -->
+      <!-- Link Principal (Destaque sólido limpo) -->
       <a
         href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20Tiaras%20da%20Mimi%20e%20gostaria%20de%20fazer%20um%20pedido."
         target="_blank"
         rel="noopener"
-        class="link-card group flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-[#357E82] to-[#45979A] text-white shadow-[0_14px_30px_-10px_rgba(53,126,130,0.55)] hover:-translate-y-0.5 active:scale-[0.99] transition"
+        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-[#2E7579] text-white shadow-[0_14px_28px_-10px_rgba(36,92,95,0.45)] hover:bg-[#266366] hover:-translate-y-0.5 active:scale-[0.99] transition"
       >
         <div class="flex items-center gap-3.5">
-          <span class="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+          <span class="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
             </svg>
           </span>
           <div>
             <p class="font-display font-bold text-[15px] leading-tight">Fazer Pedido no WhatsApp</p>
-            <p class="text-xs text-white/85 mt-0.5">Atendimento rápido · (83) 98668-0720</p>
+            <p class="text-xs text-white/80 mt-0.5">Atendimento rápido · (83) 98668-0720</p>
           </div>
         </div>
         <span class="text-white/80 group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 2: Encomendas Personalizadas -->
+      <!-- Link 2 -->
       <a
         href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Quero%20encomendar%20uma%20tiara%20ou%20la%C3%A7o%20personalizado%20na%20Tiaras%20da%20Mimi."
         target="_blank"
         rel="noopener"
-        class="link-card group flex items-center justify-between p-4 rounded-2xl bg-white/95 border border-[#66B2B5]/35 shadow-sm hover:border-[#45979A] hover:-translate-y-0.5 active:scale-[0.99] transition"
+        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-white shadow-[0_6px_20px_-6px_rgba(36,92,95,0.12)] hover:shadow-[0_12px_26px_-8px_rgba(36,92,95,0.2)] hover:-translate-y-0.5 active:scale-[0.99] transition"
       >
         <div class="flex items-center gap-3.5">
-          <span class="w-11 h-11 rounded-xl bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <span class="w-10 h-10 rounded-full bg-[#EAF5F5] text-[#2E7579] flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-4.9-3.6h6.1z"/>
             </svg>
           </span>
@@ -129,19 +128,19 @@
             <p class="text-xs text-slate-500 mt-0.5">Escolha cores, temas e detalhes sob medida</p>
           </div>
         </div>
-        <span class="text-[#45979A] group-hover:translate-x-1 transition">→</span>
+        <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 3: Instagram -->
+      <!-- Link 3 -->
       <a
         href="https://www.instagram.com/tiaras_da_mimi/"
         target="_blank"
         rel="noopener"
-        class="link-card group flex items-center justify-between p-4 rounded-2xl bg-white/95 border border-[#66B2B5]/35 shadow-sm hover:border-[#45979A] hover:-translate-y-0.5 active:scale-[0.99] transition"
+        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-white shadow-[0_6px_20px_-6px_rgba(36,92,95,0.12)] hover:shadow-[0_12px_26px_-8px_rgba(36,92,95,0.2)] hover:-translate-y-0.5 active:scale-[0.99] transition"
       >
         <div class="flex items-center gap-3.5">
-          <span class="w-11 h-11 rounded-xl bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <span class="w-10 h-10 rounded-full bg-[#EAF5F5] text-[#2E7579] flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
               <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
@@ -152,19 +151,19 @@
             <p class="text-xs text-slate-500 mt-0.5">@tiaras_da_mimi · Novidades da semana</p>
           </div>
         </div>
-        <span class="text-[#45979A] group-hover:translate-x-1 transition">→</span>
+        <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 4: Catálogo / Kits -->
+      <!-- Link 4 -->
       <a
         href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Pode%20me%20enviar%20as%20op%C3%A7%C3%B5es%20e%20valores%20dos%20kits%20dispon%C3%ADveis?"
         target="_blank"
         rel="noopener"
-        class="link-card group flex items-center justify-between p-4 rounded-2xl bg-white/95 border border-[#66B2B5]/35 shadow-sm hover:border-[#45979A] hover:-translate-y-0.5 active:scale-[0.99] transition"
+        class="link-card group flex items-center justify-between px-4 py-4 rounded-2xl bg-white shadow-[0_6px_20px_-6px_rgba(36,92,95,0.12)] hover:shadow-[0_12px_26px_-8px_rgba(36,92,95,0.2)] hover:-translate-y-0.5 active:scale-[0.99] transition"
       >
         <div class="flex items-center gap-3.5">
-          <span class="w-11 h-11 rounded-xl bg-[#E0F0F0] text-[#357E82] flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <span class="w-10 h-10 rounded-full bg-[#EAF5F5] text-[#2E7579] flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
               <path d="M3 6h18"/>
               <path d="M16 10a4 4 0 0 1-8 0"/>
@@ -175,35 +174,36 @@
             <p class="text-xs text-slate-500 mt-0.5">Consulte peças disponíveis hoje</p>
           </div>
         </div>
-        <span class="text-[#45979A] group-hover:translate-x-1 transition">→</span>
+        <span class="text-slate-400 group-hover:text-[#2E7579] group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Card informativo com selos de confiança -->
-      <div class="link-card p-5 rounded-2xl bg-white/85 border border-[#66B2B5]/35 backdrop-blur-xs">
-        <p class="text-[11px] uppercase tracking-[0.18em] text-[#45979A] font-semibold">Como funciona</p>
-        <div class="mt-3 grid grid-cols-3 gap-2.5 text-center">
-          <div class="p-2.5 rounded-xl bg-[#E0F0F0]/70">
-            <p class="font-display font-bold text-sm text-[#245C5F]">1. Escolha</p>
-            <p class="text-[11px] text-slate-600 mt-0.5">Modelo e cor</p>
-          </div>
-          <div class="p-2.5 rounded-xl bg-[#E0F0F0]/70">
-            <p class="font-display font-bold text-sm text-[#245C5F]">2. Produção</p>
-            <p class="text-[11px] text-slate-600 mt-0.5">Feito à mão</p>
-          </div>
-          <div class="p-2.5 rounded-xl bg-[#E0F0F0]/70">
-            <p class="font-display font-bold text-sm text-[#245C5F]">3. Entrega</p>
-            <p class="text-[11px] text-slate-600 mt-0.5">Combine no Zap</p>
-          </div>
+      <!-- Faixa limpa de etapas (sem bordas azuis nem caixas dentro de caixa) -->
+      <div class="link-card mt-5 py-4 px-2 rounded-2xl bg-white/80 shadow-[0_6px_20px_-6px_rgba(36,92,95,0.1)] grid grid-cols-3 divide-x divide-slate-200/80 text-center">
+        <div class="px-2">
+          <p class="font-display font-bold text-sm text-[#1F5356]">1. Escolha</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">Modelo e cor</p>
+        </div>
+        <div class="px-2">
+          <p class="font-display font-bold text-sm text-[#1F5356]">2. Produção</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">Feito à mão</p>
+        </div>
+        <div class="px-2">
+          <p class="font-display font-bold text-sm text-[#1F5356]">3. Entrega</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">Combine no Zap</p>
         </div>
       </div>
 
-      <!-- Link cruzado para a outra marca dela -->
+      <!-- Link cruzado para o Ateliê Junino -->
       <a
-        href="https://ateliejunino.asales.online" target="_blank" rel="noopener"
-        class="link-card group flex items-center justify-between p-4 rounded-2xl bg-stone-900 text-white shadow-sm hover:-translate-y-0.5 transition"
+        href="https://ateliejunino.asales.online"
+        target="_blank"
+        rel="noopener"
+        class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-stone-950 text-white shadow-[0_10px_24px_-8px_rgba(0,0,0,0.35)] hover:-translate-y-0.5 transition"
       >
         <div class="flex items-center gap-3.5">
-          <img src="./assets/logo-junino-branco.jpg" alt="Ateliê Junino" class="w-11 h-11 rounded-xl object-contain bg-black p-1 mix-blend-screen shrink-0" />
+          <span class="w-10 h-10 rounded-full overflow-hidden bg-black flex items-center justify-center p-1.5 shrink-0">
+            <img src="./assets/logo-junino-branco.jpg" alt="Ateliê Junino" class="w-full h-full object-contain rounded-full mix-blend-screen" />
+          </span>
           <div>
             <p class="text-[10px] uppercase tracking-[0.18em] text-[#E5C98B] font-semibold">Conheça também</p>
             <p class="font-display font-bold text-[15px] leading-tight">Ateliê Junino</p>
@@ -215,8 +215,8 @@
     </section>
 
     <!-- Rodapé -->
-    <footer class="link-card mt-10 text-center space-y-2">
-      <div class="h-[2px] w-16 mx-auto rounded-full bg-gradient-to-r from-transparent via-[#45979A] to-transparent"></div>
+    <footer class="link-card mt-12 text-center space-y-2">
+      <div class="h-[1px] w-14 mx-auto bg-[#2E7579]/25"></div>
       <p class="text-xs text-slate-500">Tiaras da Mimi · Campina Grande, PB</p>
     </footer>
   </main>
@@ -228,12 +228,12 @@
 
     if (!prefersReduced) {
       // 1. Entrada suave do topo
-      gsap.from("#logo-nuvem", { scale: 0.85, opacity: 0, duration: 0.8, ease: "back.out(1.4)" });
-      gsap.from(".hero-item", { y: 18, opacity: 0, duration: 0.65, stagger: 0.1, delay: 0.15, ease: "power2.out" });
+      gsap.from("#logo-nuvem", { scale: 0.88, opacity: 0, duration: 0.75, ease: "back.out(1.4)" });
+      gsap.from(".hero-item", { y: 18, opacity: 0, duration: 0.65, stagger: 0.1, delay: 0.12, ease: "power2.out" });
 
-      // 2. Flutuação contínua da nuvem da logo
+      // 2. Flutuação contínua da logo
       gsap.to("#logo-nuvem", {
-        y: -7,
+        y: -6,
         duration: 2.6,
         repeat: -1,
         yoyo: true,
@@ -282,11 +282,10 @@
       // 6. Cada card de link aparece suavemente ao entrar na tela no scroll
       gsap.utils.toArray(".link-card").forEach((card, idx) => {
         gsap.from(card, {
-          y: 28,
+          y: 26,
           opacity: 0,
-          scale: 0.97,
-          duration: 0.6,
-          delay: idx < 2 ? 0.25 + idx * 0.08 : 0,
+          duration: 0.55,
+          delay: idx < 2 ? 0.22 + idx * 0.08 : 0,
           ease: "power2.out",
           scrollTrigger: {
             trigger: card,
