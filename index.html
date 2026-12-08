@@ -29,13 +29,13 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
-<body class="min-h-screen bg-[#E0F0F0] text-slate-800 font-body overflow-x-hidden selection:bg-[#357E82] selection:text-white">
+<body class="min-h-screen bg-[#E0F0F0] text-slate-800 font-body overflow-x-hidden overscroll-y-none selection:bg-[#357E82] selection:text-white">
 
   <!-- Barra de progresso sutil no topo controlada pelo scroll -->
   <div id="scroll-bar" class="fixed top-0 left-0 right-0 h-[3px] bg-[#357E82] origin-left scale-x-0 z-50"></div>
 
-  <!-- Fundo com estampa de laços em movimento contínuo e parallax -->
-  <div id="bg-lacos" class="fixed inset-0 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.13] mix-blend-multiply pointer-events-none scale-110"></div>
+  <!-- Fundo com estampa de laços com folga vertical (evita travar ou dar pulo no topo/fim da tela) -->
+  <div id="bg-lacos" class="fixed -inset-y-24 -inset-x-6 bg-[url('./assets/lacos-pattern.jpg')] bg-cover bg-center opacity-[0.13] mix-blend-multiply pointer-events-none will-change-transform"></div>
 
   <!-- Halo suave respirando atrás do topo -->
   <div id="mimi-aura" class="fixed top-[-80px] left-1/2 -translate-x-1/2 w-[380px] h-[380px] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.85)_0%,rgba(224,240,240,0)_70%)] pointer-events-none"></div>
@@ -243,20 +243,18 @@
 
   <script>
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
 
     // ============================================================
-    // DADOS DO ROLL 3D INFINITO (Pronto para trocar por fotos reais)
-    // Basta preencher `img: "./assets/foto-1.jpg"` em cada item
+    // DADOS DO ROLL 3D INFINITO (Modelos ilustrativos — fáceis de trocar pelas fotos da cliente)
     // ============================================================
     const CAROUSEL_ITEMS = [
-      { tag: "COLEÇÃO · LAÇOS", title: "Laço Boutique", img: null, bg: "linear-gradient(155deg,#ffffff 0%,#D8ECEC 100%)", accent: "#2E7579" },
-      { tag: "FEITO À MÃO", title: "Tiara de Pérolas", img: null, bg: "linear-gradient(155deg,#F8FCFC 0%,#C8E4E5 100%)", accent: "#357E82" },
-      { tag: "DELICADEZA", title: "Parzinho Escolar", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#DCEFEF 100%)", accent: "#45979A" },
-      { tag: "SOB MEDIDA", title: "Kit Maternidade", img: null, bg: "linear-gradient(155deg,#F4FAFA 0%,#BFE0E1 100%)", accent: "#245C5F" },
-      { tag: "ACESSÓRIOS", title: "Tiara Bordada", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#D4EBEB 100%)", accent: "#2E7579" },
-      { tag: "DESTAQUE", title: "Laço de Organza", img: null, bg: "linear-gradient(155deg,#F6FBFB 0%,#C9E5E6 100%)", accent: "#357E82" },
-      { tag: "EXCLUSIVO", title: "Faixinha Baby", img: null, bg: "linear-gradient(155deg,#FFFFFF 0%,#D8EDED 100%)", accent: "#45979A" },
-      { tag: "ENCOMENDA", title: "Kit Festa", img: null, bg: "linear-gradient(155deg,#F3FAFA 0%,#C2E2E3 100%)", accent: "#245C5F" }
+      { tag: "COLEÇÃO · LAÇOS", title: "Laço Boutique Pérolas", img: "./assets/galeria-1.jpg" },
+      { tag: "FEITO À MÃO", title: "Tiara de Pérolas Mint", img: "./assets/galeria-2.jpg" },
+      { tag: "DELICADEZA", title: "Parzinho de Organza", img: "./assets/galeria-3.jpg" },
+      { tag: "RECÉM-NASCIDO", title: "Faixinha Baby Bordada", img: "./assets/galeria-4.jpg" },
+      { tag: "LUXO ARTESANAL", title: "Tiara Bordada Strass", img: "./assets/galeria-5.jpg" },
+      { tag: "PRESENTE", title: "Kit Trio Pastel", img: "./assets/galeria-6.jpg" }
     ];
 
     // Construção do Carrossel Orbital 3D Infinito
@@ -435,16 +433,13 @@
         }
       });
 
-      // 4. Parallax suave na estampa de laços ao rolar
+      // 4. Movimento suave e contínuo na estampa de laços (independente do scroll, zero pulo no topo/fim)
       gsap.to("#bg-lacos", {
-        y: -60,
-        ease: "none",
-        scrollTrigger: {
-          trigger: document.body,
-          start: "top top",
-          end: "bottom bottom",
-          scrub: 1
-        }
+        y: -22,
+        duration: 12,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut"
       });
 
       // 5. Cada card de link aparece suavemente ao entrar na tela
